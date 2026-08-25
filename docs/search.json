@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "DataScience.html",
+    "href": "DataScience.html",
+    "title": "Data Science",
+    "section": "",
+    "text": "What do you think being a data scientist is about?\nBeing a data scientist is all about transforming data into meaningful information. This requires an understanding of the data coming in and out of a data pipeline, as well as the overarching objectives/audience for the task. Data science is the foundation for data-driven decision making.\nWhat differences/similarities do you see between data scientists and statisticians?\nThere are many similarities between data scientists and statisticians, but the primary difference seems to be the scale and type of data used by each group:\n\ndata scientists primarily work with large data sets (cloud-hosted) covering a wide range of topics (e.g., study data, milestones, capitation)\nstatisticians primarily work with smaller data sets (locally stored) with a narrower/targeted research objective (e.g., just study data)\n\nHow do you view yourself in relation to these two areas?\nI see myself as both a data scientist and a statistician. While my work and interests primarily fall into the “statistician” bucket (RE: #2), both remain firmly planted in my definition of a data scientist (RE: #1)."
+  },
+  {
+    "objectID": "DataScience.html#short-response",
+    "href": "DataScience.html#short-response",
+    "title": "Data Science",
+    "section": "",
+    "text": "What do you think being a data scientist is about?\nBeing a data scientist is all about transforming data into meaningful information. This requires an understanding of the data coming in and out of a data pipeline, as well as the overarching objectives/audience for the task. Data science is the foundation for data-driven decision making.\nWhat differences/similarities do you see between data scientists and statisticians?\nThere are many similarities between data scientists and statisticians, but the primary difference seems to be the scale and type of data used by each group:\n\ndata scientists primarily work with large data sets (cloud-hosted) covering a wide range of topics (e.g., study data, milestones, capitation)\nstatisticians primarily work with smaller data sets (locally stored) with a narrower/targeted research objective (e.g., just study data)\n\nHow do you view yourself in relation to these two areas?\nI see myself as both a data scientist and a statistician. While my work and interests primarily fall into the “statistician” bucket (RE: #2), both remain firmly planted in my definition of a data scientist (RE: #1)."
+  },
+  {
+    "objectID": "DataScience.html#data-exploration",
+    "href": "DataScience.html#data-exploration",
+    "title": "Data Science",
+    "section": "Data Exploration",
+    "text": "Data Exploration\nUsing the iris dataset:\n\ny &lt;- density(iris$Petal.Width)\n\nExplore the object y:\n\nclass(y)\n\n[1] \"density\"\n\ntypeof(y)\n\n[1] \"list\"\n\nstr(y)\n\nList of 8\n $ x         : num [1:512] -0.656 -0.648 -0.64 -0.633 -0.625 ...\n $ y         : num [1:512] 0.00161 0.00178 0.00197 0.00217 0.00239 ...\n $ bw        : num 0.252\n $ n         : int 150\n $ old.coords: logi FALSE\n $ call      : language density.default(x = iris$Petal.Width)\n $ data.name : chr \"iris$Petal.Width\"\n $ has.na    : logi FALSE\n - attr(*, \"class\")= chr \"density\"\n\n\nDensity plot of y:"
+  }
+]
